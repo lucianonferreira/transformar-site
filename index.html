@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PecLeite · Transformar Consultoria</title>
+<meta name="claude:search" content="Página de apresentação do PecLeite, sistema de gestão de fazendas leiteiras com assistente no WhatsApp, produto da Transformar Consultoria. Mostra o que o sistema faz, como funciona o lançamento por WhatsApp, quem é a empresa e os contatos. Visual verde de pasto, como um site institucional de produto.">
+<meta name="description" content="PecLeite é o sistema de gestão da fazenda leiteira da Transformar Consultoria: rebanho, reprodução, controle leiteiro e ocorrências, com lançamento por texto, áudio ou foto no WhatsApp.">
+<meta property="og:title" content="PecLeite, um produto da Transformar Consultoria">
+<meta property="og:description" content="Gestão da fazenda leiteira, com lançamento pelo WhatsApp.">
+<meta property="og:type" content="website">
+<link rel="icon" href="img/pecleite.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--verde:#1f7a45;--escuro:#123b25;--sol:#d99413;--fundo:#f5f6f2;
+--bg:light-dark(#f5f6f2,#0e1f15);--card:light-dark(#ffffff,#163324);--ink:light-dark(#15231a,#eef2ec);--sub:light-dark(#4a5a4f,#b9c8bd);--linha:light-dark(#dfe4da,#25473a);--link:light-dark(#1f7a45,#7fd3a2)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Nunito Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--link)}
+h1,h2,h3{line-height:1.1;margin:0 0 .5em;font-weight:800}
+h2{font-size:clamp(28px,4vw,40px)}
+h3{font-size:20px}
+.num{font-family:"Atkinson Hyperlegible",sans-serif;font-weight:700}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* topo */
+header{background:var(--escuro);color:#fff;position:sticky;top:0;z-index:5}
+header .wrap{display:flex;align-items:center;gap:16px;min-height:64px;flex-wrap:wrap}
+.marca{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:22px}
+.marca svg{width:34px;height:34px;color:#5fc287}
+.marca small{display:block;font-weight:600;font-size:12px;color:#b8d8c3;line-height:1.1}
+nav{margin-left:auto;display:flex;gap:4px;flex-wrap:wrap}
+nav a{color:#e6f2ea;text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:600;font-size:15px}
+nav a:hover,nav a:focus-visible{background:#ffffff1f}
+nav a.btn{background:var(--sol);color:#1d1404}
+@media(max-width:760px){nav a:not(.btn){display:none}}
+
+/* abertura */
+.hero{background:var(--verde);color:#fff;padding:56px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:48px;align-items:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+.hero h1{font-size:clamp(36px,5.4vw,56px);line-height:1.05}
+.hero p.lead{font-size:20px;color:#e3f3e8;max-width:34em}
+.selo{display:inline-block;background:#ffffff26;border-radius:999px;padding:6px 14px;font-weight:700;font-size:14px;margin-bottom:18px}
+.acoes{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+.b{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:10px;font-weight:800;text-decoration:none}
+.b.sol{background:var(--sol);color:#1d1404}
+.b.cl{background:#ffffff1f;color:#fff;border:1px solid #ffffff55}
+.b:focus-visible{outline:3px solid #fff;outline-offset:2px}
+
+/* celular */
+.cel{justify-self:center;width:min(340px,100%);background:#0b1a11;border-radius:34px;padding:12px;box-shadow:0 30px 60px #0005}
+.tela{background:#e9e2d6;border-radius:24px;overflow:hidden;font-size:14.5px;color:#13201a}
+.barra{background:#123b25;color:#fff;display:flex;align-items:center;gap:10px;padding:12px 14px}
+.barra .av{width:36px;height:36px;border-radius:50%;background:#fff;display:grid;place-items:center}
+.barra .av svg{width:24px;height:24px;color:#1f7a45}
+.barra b{display:block;font-size:15px}.barra span{font-size:12px;color:#b8d8c3}
+.conversa{padding:14px 10px 16px;display:flex;flex-direction:column;gap:8px}
+.m{max-width:86%;padding:8px 11px;border-radius:10px;line-height:1.4;box-shadow:0 1px 0 #0001}
+.m.eu{align-self:flex-end;background:#d4f5c4;border-top-right-radius:2px}
+.m.ele{align-self:flex-start;background:#fff;border-top-left-radius:2px}
+.m .num{font-size:14px}
+.bts{display:flex;gap:6px;margin-top:8px}
+.bts span{flex:1;text-align:center;background:#f0f6f2;color:#1f7a45;border-radius:7px;padding:6px 4px;font-weight:800;font-size:13px}
+.nota{font-size:13px;color:#d4eadb;text-align:center;margin-top:10px}
+
+/* seções */
+section{padding:64px 0}
+.intro{max-width:46em;color:var(--sub);font-size:18px;margin-bottom:28px}
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--linha);border-radius:14px;padding:22px}
+.card svg{width:30px;height:30px;color:var(--verde);margin-bottom:10px}
+.card p{margin:0;color:var(--sub);font-size:16px}
+
+.passos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;counter-reset:p}
+.passo{background:var(--card);border-radius:14px;padding:22px;border:1px solid var(--linha);position:relative}
+.passo::before{counter-increment:p;content:counter(p);font:700 22px "Atkinson Hyperlegible",sans-serif;color:#fff;background:var(--verde);width:42px;height:42px;border-radius:50%;display:grid;place-items:center;margin-bottom:12px}
+.passo p{margin:0;color:var(--sub);font-size:16px}
+
+.faixa{background:var(--escuro);color:#eef5f0}
+.faixa h2{color:#fff}
+.faixa .intro{color:#c3d9ca}
+.regras{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.regras div{border-left:4px solid var(--sol);padding-left:16px}
+.regras b{display:block;font-size:19px;color:#fff;margin-bottom:4px}
+.regras p{margin:0;color:#c3d9ca;font-size:16px}
+
+.tondico{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+@media(max-width:860px){.tondico{grid-template-columns:minmax(0,1fr)}}
+.homen{background:var(--card);border:1px solid var(--linha);border-radius:14px;padding:26px;font-size:18px}
+.homen b{color:var(--verde)}
+
+.empresa{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center;background:var(--card);border:1px solid var(--linha);border-radius:16px;padding:28px}
+.empresa img{width:110px;height:110px;border-radius:12px;background:#fff}
+@media(max-width:600px){.empresa{grid-template-columns:minmax(0,1fr)}}
+dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 18px;margin:14px 0 0}
+dt{color:var(--sub);font-weight:600}dd{margin:0}
+
+.contatos{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.contatos .card b{display:block;font-size:22px;margin:4px 0}
+.contatos .card .rot{color:var(--sub);font-weight:700;font-size:15px}
+
+footer{background:var(--escuro);color:#c3d9ca;padding:36px 0;font-size:15px}
+footer .wrap{display:flex;gap:16px 32px;flex-wrap:wrap;justify-content:space-between;align-items:center}
+footer a{color:#fff}
+footer .lk{display:flex;gap:18px;flex-wrap:wrap}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="marca" href="#topo" aria-label="PecLeite, início">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M20 3C14 12 8 18 8 25a12 12 0 0 0 24 0c0-7-6-13-12-22z" fill="currentColor"/><path d="M14 29c4-1 8-5 9-12" stroke="#123b25" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M17.5 25.5l-3.4-2.2M20.6 21.4l-3-2.8" stroke="#123b25" stroke-width="2.2" stroke-linecap="round"/></svg>
+      <span>PecLeite<small>da Transformar Consultoria</small></span>
+    </a>
+    <nav aria-label="Seções">
+      <a href="#o-que-faz">O que faz</a>
+      <a href="#whatsapp">WhatsApp</a>
+      <a href="#quem-faz">Quem faz</a>
+      <a href="#contato">Contato</a>
+      <a class="btn" href="https://pecleite.transformaragrosustentavel.com.br">Entrar</a>
+    </nav>
+  </div>
+</header>
+
+<main id="topo">
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <span class="selo">Em fase piloto em fazenda leiteira de Minas Gerais</span>
+      <h1>PecLeite: a fazenda leiteira organizada, do curral ao WhatsApp.</h1>
+      <p class="lead">Rebanho, reprodução, controle leiteiro e ocorrências num só sistema. O vaqueiro lança por texto, áudio ou foto no WhatsApp; o dono e o técnico acompanham os indicadores na tela.</p>
+      <div class="acoes">
+        <a class="b sol" href="#contato">Falar com a Transformar</a>
+        <a class="b cl" href="#whatsapp">Como funciona o WhatsApp</a>
+      </div>
+    </div>
+    <div>
+      <div class="cel" role="img" aria-label="Exemplo de conversa no WhatsApp do PecLeite: o vaqueiro lança um cio e confirma">
+        <div class="tela">
+          <div class="barra">
+            <div class="av"><svg viewBox="0 0 40 40"><path d="M20 3C14 12 8 18 8 25a12 12 0 0 0 24 0c0-7-6-13-12-22z" fill="currentColor"/><path d="M14 29c4-1 8-5 9-12" stroke="#fff" stroke-width="2.6" fill="none" stroke-linecap="round"/></svg></div>
+            <div><b>PecLeite</b><span>Conta comercial</span></div>
+          </div>
+          <div class="conversa">
+            <div class="m eu">Cio na <span class="num">2539</span> hoje cedo</div>
+            <div class="m ele">Confere antes de gravar:<br>Cio · vaca <span class="num">2539</span><br>Data: <span class="num">18/12/2026</span> (hoje)
+              <div class="bts"><span>Confirmar</span><span>Corrigir</span></div></div>
+            <div class="m eu">Confirmar</div>
+            <div class="m ele">Gravado. Registro nº <span class="num">8</span>.
+              <div class="bts"><span>Desfazer</span></div></div>
+          </div>
+        </div>
+      </div>
+      <p class="nota">Exemplo ilustrativo de conversa.</p>
+    </div>
+  </div>
+</div>
+
+<section id="o-que-faz">
+  <div class="wrap">
+    <h2>O que o PecLeite faz</h2>
+    <p class="intro">Um sistema pensado para a rotina da fazenda leiteira, para o dono, o gerente, o vaqueiro e o técnico que atende a propriedade. Cada fazenda tem os seus dados separados.</p>
+    <div class="grade" id="modulos"></div>
+  </div>
+</section>
+
+<section id="whatsapp" class="faixa">
+  <div class="wrap">
+    <h2>Lançamento pelo WhatsApp</h2>
+    <p class="intro">O número oficial do PecLeite no WhatsApp é <b class="num" style="color:#fff">+55 34 99668-6000</b>. Ele atende quem já é usuário de uma fazenda no PecLeite e ligou o próprio número no sistema.</p>
+    <div class="passos" id="passos" style="margin-bottom:40px"></div>
+    <div class="regras" id="regras"></div>
+  </div>
+</section>
+
+<section id="tondico">
+  <div class="wrap tondico">
+    <div>
+      <h2>Quem responde é o Tondico</h2>
+      <p class="intro" style="margin:0">O assistente do PecLeite usa inteligência artificial para entender a mensagem, consultar a fazenda e montar o lançamento. Ele fala só dos assuntos da fazenda e não indica dose, carência nem protocolo de medicamento: isso cabe ao veterinário responsável.</p>
+    </div>
+    <div class="homen">O nome é uma homenagem a <b>Antônio Carlos Ferreira, o Tondico, pecuarista</b>.</div>
+  </div>
+</section>
+
+<section id="quem-faz" style="padding-top:0">
+  <div class="wrap">
+    <h2>Quem faz o PecLeite</h2>
+    <div class="empresa">
+      <img src="img/transformar.png" alt="Logotipo da Transformar Consultoria">
+      <div>
+        <p style="margin:0;font-size:18px">O PecLeite é um produto da <b>Transformar Consultoria</b>, empresa de consultoria agronômica de Uberaba-MG que atende produtores rurais em várias regiões do Brasil.</p>
+        <dl>
+          <dt>Razão social</dt><dd>Transformar Consultoria Ltda.</dd>
+          <dt>CNPJ</dt><dd class="num">43.511.949/0001-69</dd>
+          <dt>Cidade</dt><dd>Uberaba-MG</dd>
+          <dt>Responsável técnico</dt><dd>Luciano Ferreira, Engenheiro Agrônomo</dd>
+        </dl>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contato" style="padding-top:0">
+  <div class="wrap">
+    <h2>Contato</h2>
+    <div class="contatos">
+      <div class="card"><span class="rot">Comercial e suporte</span><b class="num">+55 34 99223-6000</b><p>Telefone e WhatsApp da Transformar.</p></div>
+      <div class="card"><span class="rot">E-mail</span><b style="font-size:18px;overflow-wrap:anywhere">transformar.agrosustentavel@gmail.com</b><p>Pedidos sobre dados pessoais também por aqui.</p></div>
+      <div class="card"><span class="rot">Instagram</span><b style="font-size:18px;overflow-wrap:anywhere"><a href="https://www.instagram.com/transformaragrosustentavel/">@transformaragrosustentavel</a></b><p>Novidades da Transformar.</p></div>
+      <div class="card"><span class="rot">WhatsApp do PecLeite</span><b class="num">+55 34 99668-6000</b><p>Canal de lançamento para usuários cadastrados.</p></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>PecLeite é um produto da Transformar Consultoria Ltda. · CNPJ <span class="num">43.511.949/0001-69</span> · Uberaba-MG</div>
+    <div class="lk">
+      <a href="politica-privacidade.html">Política de privacidade</a>
+      <a href="politica-privacidade.html#exclusao">Exclusão de dados</a>
+      <a href="https://www.instagram.com/transformaragrosustentavel/">Instagram</a>
+      <a href="https://pecleite.transformaragrosustentavel.com.br">Entrar no sistema</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+const ic = {
+  vaca:'<path d="M5 9c0-3 2-5 4-5M19 9c0-3-2-5-4-5"/><rect x="6" y="7" width="12" height="11" rx="5"/><path d="M9 15h.01M15 15h.01M10 21h4"/>',
+  repro:'<path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/>',
+  leite:'<path d="M8 2h8l-1 5 2 3v11a1 1 0 0 1-1 1H8a1 1 0 0 1-1-1V10l2-3z"/><path d="M7 14h10"/>',
+  saude:'<path d="M12 3v18M3 12h18"/><rect x="3" y="3" width="18" height="18" rx="4"/>',
+  cad:'<path d="M4 4h12l4 4v12H4z"/><path d="M8 12h8M8 16h5"/>',
+  foto:'<rect x="3" y="6" width="18" height="14" rx="2"/><circle cx="12" cy="13" r="3.5"/><path d="M9 6l1.5-2h3L15 6"/>',
+  graf:'<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>',
+  fazenda:'<path d="M3 21V10l9-6 9 6v11"/><path d="M9 21v-6h6v6"/>'
+};
+const svg = k => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${ic[k]}</svg>`;
+const mods = [
+  ['vaca','Rebanho','Cadastro dos animais, categorias, lotes, entradas e baixas, com a ficha completa de cada animal.'],
+  ['repro','Reprodução','Cio, inseminação, diagnóstico de gestação, parto e secagem, com as vacas vazias, aptas e os próximos partos.'],
+  ['leite','Controle leiteiro','Produção por vaca e por lote, entregas ao laticínio e a leitura do tíquete do laticínio por foto.'],
+  ['saude','Ocorrências','Registro de ocorrências sanitárias e de manejo, com foto anexada quando precisar.'],
+  ['cad','Caderneta de Campo','Lançamento no celular mesmo sem internet; os dados sobem quando o sinal volta.'],
+  ['foto','Folha por foto','A folha de controle preenchida à mão vira lançamento: o Tondico lê a foto e você confere.'],
+  ['graf','Indicadores','Indicadores de produção e reprodução, a explicação do que mudou e a projeção dos próximos 12 meses.'],
+  ['fazenda','Várias fazendas','Dono, gerente, vaqueiro e consultoria, cada um com a sua permissão, e os dados de cada fazenda isolados.']
+];
+document.getElementById('modulos').innerHTML = mods.map(([i,t,d]) => `<div class="card">${svg(i)}<h3>${t}</h3><p>${d}</p></div>`).join('');
+const passos = [
+  ['Liga o seu número','No PecLeite, em Meu perfil, a pessoa liga o próprio WhatsApp e aceita o termo de uso do canal.'],
+  ['Manda texto, áudio ou foto','Do jeito que fala no curral: "pariu a 2539", um áudio curto ou a foto da folha.'],
+  ['Confere o resumo','O Tondico mostra o que entendeu. Só grava depois do Confirmar.'],
+  ['Pode desfazer','Logo após gravar vem o botão Desfazer, para corrigir na hora.']
+];
+document.getElementById('passos').innerHTML = passos.map(([t,d]) => `<div class="passo"><h3>${t}</h3><p>${d}</p></div>`).join('');
+const regras = [
+  ['Nada sem o seu Confirmar','Nenhum lançamento entra na fazenda sem a confirmação de quem enviou.'],
+  ['Os dados são do produtor','A fazenda e os seus dados pertencem ao produtor. A consultoria acessa por parceria que ele pode encerrar.'],
+  ['API oficial da Meta','O PecLeite usa a plataforma oficial do WhatsApp para empresas, sem aplicativos paralelos.']
+];
+document.getElementById('regras').innerHTML = regras.map(([t,d]) => `<div><b>${t}</b><p>${d}</p></div>`).join('');
+}
+</script>
+</body>
+</html>
