@@ -91,9 +91,10 @@ section{padding:64px 0}
 .regras b{display:block;font-size:19px;color:#fff;margin-bottom:4px}
 .regras p{margin:0;color:#c3d9ca;font-size:16px}
 
-.tondico{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:center}
+.tondico{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:center}
 @media(max-width:860px){.tondico{grid-template-columns:minmax(0,1fr)}}
-.homen{background:var(--card);border:1px solid var(--linha);border-radius:14px;padding:26px;font-size:18px}
+.foto{margin:0;max-width:420px;justify-self:center}.foto img{display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 18px 40px #0003}.foto figcaption{color:var(--sub);font-size:14px;margin-top:8px;text-align:center}
+.homen{background:var(--card);border:1px solid var(--linha);border-radius:14px;padding:22px 26px;font-size:17px}.homen p{margin:0 0 12px}.homen p:last-child{margin:0}
 .homen b{color:var(--verde)}
 
 .empresa{display:grid;grid-template-columns:auto minmax(0,1fr);gap:28px;align-items:center;background:var(--card);border:1px solid var(--linha);border-radius:16px;padding:28px}
@@ -182,11 +183,19 @@ footer .lk{display:flex;gap:18px;flex-wrap:wrap}
 
 <section id="tondico">
   <div class="wrap tondico">
+    <figure class="foto">
+      <img src="img/tondico.jpg" alt="Antônio Carlos Ferreira, o Tondico, de chapéu, sorrindo, com as mãos sobre um tronco de lenha" width="640" height="975" loading="lazy">
+      <figcaption>Antônio Carlos Ferreira, o Tondico. Foto: Marie Romano.</figcaption>
+    </figure>
     <div>
       <h2>Quem responde é o Tondico</h2>
-      <p class="intro" style="margin:0">O assistente do PecLeite usa inteligência artificial para entender a mensagem, consultar a fazenda e montar o lançamento. Ele fala só dos assuntos da fazenda e não indica dose, carência nem protocolo de medicamento: isso cabe ao veterinário responsável.</p>
+      <p class="intro">O assistente do PecLeite usa inteligência artificial para entender a mensagem, consultar a fazenda e montar o lançamento. Ele fala só dos assuntos da fazenda e não indica dose, carência nem protocolo de medicamento: isso cabe ao veterinário responsável.</p>
+      <div class="homen">
+        <p>O nome é uma homenagem a <b>Antônio Carlos Ferreira, o Tondico, pecuarista</b>.</p>
+        <p>Tondico nasceu em 28 de janeiro de 1938, pelas mãos de uma parteira, na Fazenda Rio Verde, em Comendador Gomes, Minas Gerais. Era o 17º dos 18 filhos de Pedro Ferreira e viveu a vida inteira na fazenda, dedicado à pecuária. Estudou só até a 4ª série, mas sempre buscou o que havia de novo: na década de 1970, já tirando leite e criando gado, fez um curso e começou a inseminação artificial, passou a fazer silagem para o gado de leite e investiu no melhoramento genético para aumentar a produção. Também plantou abacaxi, arroz, soja e milho.</p>
+        <p>Era muito trabalhador, sério, honesto e direito. Madrugava todos os dias, era alegre, expansivo e gostava de gente. Faleceu aos 78 anos, ainda com muita vitalidade: trabalhou até o último ano de vida, andando a cavalo, olhando o gado, sempre perto da fazenda e da natureza. Dar o nome dele ao assistente do PecLeite é lembrar de quem esteve sempre à frente do seu tempo e levar essa mesma vontade de avançar a outros produtores.</p>
+      </div>
     </div>
-    <div class="homen">O nome é uma homenagem a <b>Antônio Carlos Ferreira, o Tondico, pecuarista</b>.</div>
   </div>
 </section>
 
